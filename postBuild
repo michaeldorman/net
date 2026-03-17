@@ -1,0 +1,6 @@
+wget --no-check-certificate -q -O data.zip "https://bgu-geography.com/net/data.zip"
+unzip data.zip
+wget --no-check-certificate -q -O output.zip "https://bgu-geography.com/net/output.zip"
+unzip output.zip
+wget --no-check-certificate -q -O net2.py "https://bgu-geography.com/net/net2.py"
+

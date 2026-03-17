@@ -1,0 +1,8 @@
+notebook 
+lxml 
+scipy 
+matplotlib 
+osmnx 
+rasterio 
+fastapi 
+geopy
